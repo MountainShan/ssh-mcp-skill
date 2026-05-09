@@ -25,12 +25,12 @@ The skill is the "use" layer; the MCP server is the "do" layer.
 
 ```bash
 mkdir -p ~/.claude/skills
-cd ~/.claude/skills
-git clone https://github.com/MountainShan/ssh-mcp-skill remote-ops
+git clone https://github.com/MountainShan/ssh-mcp-skill ~/.claude/skills/ssh-mcp-skill
 ```
 
-(The directory name `remote-ops` matches the skill's frontmatter `name:`,
-which is how Claude Code resolves the skill at trigger time.)
+Claude Code identifies the skill by the `name:` field in `SKILL.md`'s
+frontmatter (`remote-ops`), not by the directory name — so you can clone
+into any directory under `~/.claude/skills/`.
 
 You also need the MCP server installed and registered:
 
